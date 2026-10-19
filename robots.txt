@@ -1,8 +1,9 @@
 User-agent: *
 Allow: /
 
-# Verhindert, dass die Success-Seite bei Google auftaucht
-Disallow: /pages/success.html
+# Hinweis: /pages/success.html ist bewusst NICHT gesperrt. Die Seite trägt
+# <meta name="robots" content="noindex, follow">; Google muss sie crawlen dürfen,
+# um dieses noindex lesen zu können (eine Disallow-Regel würde es verhindern).
 
 # Link zu deiner professionellen Sitemap
 Sitemap: https://bergmair-digital.at/sitemap.xml
