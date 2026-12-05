@@ -49,6 +49,26 @@
 
     for (i = 0; i < items.length; i++) revealIO.observe(items[i]);
 
+    // Seitenende: Elemente in den letzten 10% koennen sonst nie die Trigger-Linie
+    // erreichen. Am Ende einmalig ohne Margin pruefen.
+    var end = document.createElement('div');
+    end.setAttribute('aria-hidden', 'true');
+    end.style.cssText = 'height:1px;pointer-events:none';
+    document.body.appendChild(end);
+    var endIO = new IntersectionObserver(function (entries) {
+      if (!entries[entries.length - 1].isIntersecting) return;
+      endIO.disconnect();
+      var rest = document.querySelectorAll('[data-reveal]:not(.is-in)');
+      var edgeIO = new IntersectionObserver(function (list) {
+        for (var q = 0; q < list.length; q++) {
+          if (list[q].isIntersecting) list[q].target.classList.add('is-in');
+        }
+        edgeIO.disconnect();
+      });
+      for (var r = 0; r < rest.length; r++) edgeIO.observe(rest[r]);
+    });
+    endIO.observe(end);
+
     // Marquee nur animieren, solange sichtbar
     var marquees = document.querySelectorAll('.marquee-container');
     if (marquees.length) {
