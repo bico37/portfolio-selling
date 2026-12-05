@@ -5,11 +5,11 @@
 - [ ] 1.4 Remove obsolete keyframes from `assets/css/styles.css` (keep marquee)
 
 ## 2. P2 Homepage markup (owner: worker home)
-- [ ] 2.1 Remove body opacity gate and the GSAP/ScrollTrigger script tags; load motion.css and motion.js
-- [ ] 2.2 Mark hero items with `data-hero-item` and reveal targets with `data-reveal` / `data-reveal-group`
-- [ ] 2.3 Replace blurred glow layers with `mo-glow`; remove `animate-bounce`, `animate-ping`, `animate-glow`
-- [ ] 2.4 Add `mo-lift` to cards, `data-nav` to nav, reduce card `backdrop-blur`
-- [ ] 2.5 Rebuild `assets/css/tailwind.css` if Tailwind classes changed
+- [x] 2.1 Remove body opacity gate and the GSAP/ScrollTrigger script tags; load motion.css and motion.js
+- [x] 2.2 Mark hero items with `data-hero-item` and reveal targets with `data-reveal` / `data-reveal-group`
+- [x] 2.3 Replace blurred glow layers with `mo-glow`; remove `animate-bounce`, `animate-ping`, `animate-glow`
+- [x] 2.4 Add `mo-lift` to cards, `data-nav` to nav, reduce card `backdrop-blur`
+- [x] 2.5 Rebuild `assets/css/tailwind.css` if Tailwind classes changed (rebuild deferred to integration)
 
 ## 3. P3 Case-study pages (owner: worker cases)
 - [ ] 3.1 Switch `cs-reveal` to `data-reveal` and load motion.css/motion.js on all `referenzen/*` pages; delete `assets/js/case-reveal.js` and its CSS
