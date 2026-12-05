@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('cs-reveal-all')},4000);</script>
+    <script>document.documentElement.classList.add('js');</script>
 
     <title>J4K-IMPACT: Portfolio-Website für einen Filmmaker | Bergmair.Digital</title>
     <meta name="description" content="Fallstudie: Portfolio-Website für den Filmmaker J4K-IMPACT. Showreel im Einstieg, vier Hochformat-Arbeiten, drei klare Angebote und Anfrageformular. Gebaut mit React.">
@@ -38,6 +38,7 @@
     <link rel="stylesheet" href="/assets/css/case-study.css">
     <link rel="preload" as="image" href="/assets/img/referenzen/j4k-impact/hero-1440.webp" imagesrcset="/assets/img/referenzen/j4k-impact/hero-960.webp 960w, /assets/img/referenzen/j4k-impact/hero-1440.webp 1440w" imagesizes="(min-width: 1280px) 1152px, 100vw">
     <link rel="stylesheet" href="/assets/css/tailwind.css">
+    <link rel="stylesheet" href="/assets/css/motion.css">
     <style>html { background-color: #020617; }</style>
 
     <script type="application/ld+json">
@@ -130,19 +131,19 @@
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="ziel-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
   <div class="grid lg:grid-cols-12 gap-12">
-    <div class="cs-reveal lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ausgangslage</p><h2 id="ziel-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Eine Marke, die in Bewegung ist</h2>
+    <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ausgangslage</p><h2 id="ziel-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Eine Marke, die in Bewegung ist</h2>
       <p class="text-slate-300 text-lg leading-relaxed mb-3">Ein Filmmaker verkauft Bilder. Die Website soll deshalb zuerst Bewegtbild zeigen und erst danach erklären.</p></div>
-    <div class="lg:col-span-7 grid sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-4 content-start">
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Video zuerst</h3><p class="text-slate-300 leading-relaxed">Showreel im Einstieg, dazu vier Arbeiten im Hochformat mit Vorschau per Button.</p></div>
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Drei klare Angebote</h3><p class="text-slate-300 leading-relaxed">Social Media im Monat, Event- und Spieltagsfilm sowie Imagefilm und Reels.</p></div>
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Direkter Weg zur Anfrage</h3><p class="text-slate-300 leading-relaxed">„Projekt starten“ im Header, ein schwebender Button und ein Formular am Ende.</p></div>
+    <div data-reveal-group class="lg:col-span-7 grid sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-4 content-start">
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Video zuerst</h3><p class="text-slate-300 leading-relaxed">Showreel im Einstieg, dazu vier Arbeiten im Hochformat mit Vorschau per Button.</p></div>
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Drei klare Angebote</h3><p class="text-slate-300 leading-relaxed">Social Media im Monat, Event- und Spieltagsfilm sowie Imagefilm und Reels.</p></div>
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Direkter Weg zur Anfrage</h3><p class="text-slate-300 leading-relaxed">„Projekt starten“ im Header, ein schwebender Button und ein Formular am Ende.</p></div>
     </div>
   </div></div>
         </section>
         <section id="screens" class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="screens-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-14 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Screens</p><h2 id="screens-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Desktop und Smartphone</h2><p class="text-slate-300 text-lg">Die Arbeiten stehen im Hochformat, so wie sie später auch auf Social Media laufen. Auf dem Smartphone werden sie zur wischbaren Reihe.</p></div>
-  <div class="cs-compose cs-reveal max-w-5xl mx-auto">
+  <div data-reveal class="max-w-2xl mb-14"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Screens</p><h2 id="screens-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Desktop und Smartphone</h2><p class="text-slate-300 text-lg">Die Arbeiten stehen im Hochformat, so wie sie später auch auf Social Media laufen. Auf dem Smartphone werden sie zur wischbaren Reihe.</p></div>
+  <div data-reveal class="cs-compose max-w-5xl mx-auto">
     <div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-glow-orange">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
@@ -153,25 +154,25 @@
         </section>
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="details-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-14 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Details</p><h2 id="details-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Vom Look bis zur Anfrage</h2></div>
+  <div data-reveal class="max-w-2xl mb-14"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Details</p><h2 id="details-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Vom Look bis zur Anfrage</h2></div>
   <div class="space-y-20 lg:space-y-28">
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5 "><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Capabilities</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Drei Felder, drei große Panels</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Brand &amp; Social, Events und Sport bekommen je ein eigenes Panel mit Foto, Leitsatz und Stichworten. Die kräftige Farbfläche setzt den Abschnitt klar vom Rest ab. Der Screenshot zeigt das erste Panel.</p></div>
-  <div class="cs-reveal lg:col-span-7 "><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Capabilities</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Drei Felder, drei große Panels</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Brand &amp; Social, Events und Sport bekommen je ein eigenes Panel mit Foto, Leitsatz und Stichworten. Die kräftige Farbfläche setzt den Abschnitt klar vom Rest ab. Der Screenshot zeigt das erste Panel.</p></div>
+  <div data-reveal class="lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-400 text-xs px-3 py-1 rounded-full border border-slate-800">j4k-impact.at/#services</span>
   </div><img src="/assets/img/referenzen/j4k-impact/services-1440.webp" srcset="/assets/img/referenzen/j4k-impact/services-960.webp 960w, /assets/img/referenzen/j4k-impact/services-1440.webp 1440w" sizes="(min-width: 1024px) 700px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Abschnitt Capabilities mit Headline From first idea to final frame und dem Panel Brand und Social auf orangem Hintergrund" class="block w-full h-auto"></div></div></div>
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Angebote</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Formate statt Preislisten</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Drei nummerierte Karten beschreiben, was geliefert wird: laufende Videos für Social Media, ein Event- oder Spieltagsfilm, Imagefilm und Reels. Jede Karte führt zum Formular.</p></div>
-  <div class="cs-reveal lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Angebote</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Formate statt Preislisten</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Drei nummerierte Karten beschreiben, was geliefert wird: laufende Videos für Social Media, ein Event- oder Spieltagsfilm, Imagefilm und Reels. Jede Karte führt zum Formular.</p></div>
+  <div data-reveal class="lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-400 text-xs px-3 py-1 rounded-full border border-slate-800">j4k-impact.at/#offers</span>
   </div><img src="/assets/img/referenzen/j4k-impact/offers-1440.webp" srcset="/assets/img/referenzen/j4k-impact/offers-960.webp 960w, /assets/img/referenzen/j4k-impact/offers-1440.webp 1440w" sizes="(min-width: 1024px) 700px, 100vw" width="1440" height="1382" loading="lazy" decoding="async" alt="Abschnitt Angebote mit drei nummerierten Karten: Social Media jeden Monat, Event- und Spieltagsfilm sowie Imagefilm und Reels" class="block w-full h-auto"></div></div></div>
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5 "><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Kontakt</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Anfrage mit wenigen Eckdaten</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Das Formular fragt Name, E-Mail, Projektart, gewünschtes Angebot und eine kurze Beschreibung ab. Zeitraum und Organisation sind optional.</p></div>
-  <div class="cs-reveal lg:col-span-7 "><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Kontakt</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Anfrage mit wenigen Eckdaten</h3><p class="text-slate-300 text-lg leading-relaxed mb-3">Das Formular fragt Name, E-Mail, Projektart, gewünschtes Angebot und eine kurze Beschreibung ab. Zeitraum und Organisation sind optional.</p></div>
+  <div data-reveal class="lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-400 text-xs px-3 py-1 rounded-full border border-slate-800">j4k-impact.at/#contact</span>
@@ -180,26 +181,26 @@
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="mobil-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Mobil</p><h2 id="mobil-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Menü und Panels auf dem Handy</h2><p class="text-slate-300 text-lg">Das Menü öffnet als Vollbild mit nummerierten Einträgen, die Panels stapeln sich einspaltig.</p></div>
-  <div class="cs-snap" role="list" aria-label="Smartphone-Ansichten">
-    <figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-hero-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-hero-390.webp 390w, /assets/img/referenzen/j4k-impact/m-hero-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Startseite von J4K-IMPACT auf dem Smartphone mit Headline und Buttons"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Einstieg</figcaption></figure><figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-menu-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-menu-390.webp 390w, /assets/img/referenzen/j4k-impact/m-menu-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Geöffnetes Vollbild-Menü mit den Einträgen Work, Services, About und Kontakt"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Menü</figcaption></figure><figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-services-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-services-390.webp 390w, /assets/img/referenzen/j4k-impact/m-services-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Abschnitt Capabilities auf dem Smartphone mit orangem Hintergrund"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Capabilities</figcaption></figure>
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Mobil</p><h2 id="mobil-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Menü und Panels auf dem Handy</h2><p class="text-slate-300 text-lg">Das Menü öffnet als Vollbild mit nummerierten Einträgen, die Panels stapeln sich einspaltig.</p></div>
+  <div data-reveal-group class="cs-snap" role="list" aria-label="Smartphone-Ansichten">
+    <figure data-reveal role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-hero-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-hero-390.webp 390w, /assets/img/referenzen/j4k-impact/m-hero-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Startseite von J4K-IMPACT auf dem Smartphone mit Headline und Buttons"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Einstieg</figcaption></figure><figure data-reveal role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-menu-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-menu-390.webp 390w, /assets/img/referenzen/j4k-impact/m-menu-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Geöffnetes Vollbild-Menü mit den Einträgen Work, Services, About und Kontakt"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Menü</figcaption></figure><figure data-reveal role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900 "><img src="/assets/img/referenzen/j4k-impact/m-services-780.webp" srcset="/assets/img/referenzen/j4k-impact/m-services-390.webp 390w, /assets/img/referenzen/j4k-impact/m-services-780.webp 780w" sizes="(min-width: 1024px) 240px, 72vw" width="390" height="844" loading="lazy" decoding="async" alt="Abschnitt Capabilities auf dem Smartphone mit orangem Hintergrund"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Capabilities</figcaption></figure>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="technik-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Technische Umsetzung</p><h2 id="technik-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was im Quelltext steht</h2><p class="text-slate-300 text-lg">Nachprüfbar an der Live-Website.</p></div>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">React mit vinext</h3><p class="text-slate-300 leading-relaxed">Server-Komponenten auf vinext, einer Next.js-kompatiblen Umgebung auf Vite. Ausgeliefert über Cloudflare.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Video mit Poster</h3><p class="text-slate-300 leading-relaxed">Das Showreel hat ein Poster-Bild und getrennte Dateien für Desktop und Smartphone. Geladen wird erst bei Bedarf (preload „none“).</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Bilder in Varianten</h3><p class="text-slate-300 leading-relaxed">Fotos liegen als WebP in zwei Größen vor, Projektposter laufen über die Bildoptimierung des Frameworks.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Bedienbar</h3><p class="text-slate-300 leading-relaxed">Skip-Link, Menü als Dialog mit aria-expanded und ein Button, der das Startvideo pausiert oder abspielt.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Anfrageformular</h3><p class="text-slate-300 leading-relaxed">Pflichtfelder, Auswahl von Projektart und Angebot sowie ein verstecktes Feld gegen Spam.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Strukturierte Daten</h3><p class="text-slate-300 leading-relaxed">Schema.org-Auszeichnung für Website und Person, dazu Open-Graph-Bild und Canonical.</p></div>
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Technische Umsetzung</p><h2 id="technik-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was im Quelltext steht</h2><p class="text-slate-300 text-lg">Nachprüfbar an der Live-Website.</p></div>
+  <div data-reveal-group class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">React mit vinext</h3><p class="text-slate-300 leading-relaxed">Server-Komponenten auf vinext, einer Next.js-kompatiblen Umgebung auf Vite. Ausgeliefert über Cloudflare.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Video mit Poster</h3><p class="text-slate-300 leading-relaxed">Das Showreel hat ein Poster-Bild und getrennte Dateien für Desktop und Smartphone. Geladen wird erst bei Bedarf (preload „none“).</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Bilder in Varianten</h3><p class="text-slate-300 leading-relaxed">Fotos liegen als WebP in zwei Größen vor, Projektposter laufen über die Bildoptimierung des Frameworks.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Bedienbar</h3><p class="text-slate-300 leading-relaxed">Skip-Link, Menü als Dialog mit aria-expanded und ein Button, der das Startvideo pausiert oder abspielt.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Anfrageformular</h3><p class="text-slate-300 leading-relaxed">Pflichtfelder, Auswahl von Projektart und Angebot sowie ein verstecktes Feld gegen Spam.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Strukturierte Daten</h3><p class="text-slate-300 leading-relaxed">Schema.org-Auszeichnung für Website und Person, dazu Open-Graph-Bild und Canonical.</p></div>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="ergebnis-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-3xl cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ergebnis</p><h2 id="ergebnis-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Bewegtbild im Mittelpunkt</h2>
+  <div data-reveal class="max-w-3xl"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ergebnis</p><h2 id="ergebnis-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Bewegtbild im Mittelpunkt</h2>
     <p class="text-slate-300 text-lg leading-relaxed mb-3">Das Ergebnis ist eine Website, die ein Portfolio zeigt, statt es zu beschreiben: Showreel, Arbeiten und Angebote in einem durchgehenden Fluss, mit der Anfrage immer in Reichweite.</p>
     <div class="mt-8"><a href="https://j4k-impact.at/" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center gap-2 px-7 py-3.5 text-base font-bold rounded-full text-white bg-gradient-to-r from-orange-600 to-amber-600 hover:shadow-[0_0_30px_rgba(234,88,12,0.4)] transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">Live-Website ansehen<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5h5v5M19 5l-8 8M5 7v12h12"></path></svg><span class="sr-only">(neuer Tab)</span></a></div></div></div>
         </section><section class="py-20 lg:py-24 bg-slate-900 border-t border-white/5" aria-labelledby="weitere-titel">
@@ -248,7 +249,7 @@
         </div>
     </footer>
 
-    <script src="/assets/js/case-reveal.js" defer></script>
+    <script src="/assets/js/motion.js" defer></script>
     <script data-goatcounter="https://bergmair-digital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
