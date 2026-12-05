@@ -17,4 +17,4 @@
 
 ## 4. Integration (owner: orchestrator)
 - [x] 4.1 Browser check desktop and mobile: no console errors, reveals fire on entry, nothing hidden after scrolling back, no GSAP requests
-- [ ] 4.2 Deploy to production and verify the live site
+- [x] 4.2 Deploy to production and verify the live site
