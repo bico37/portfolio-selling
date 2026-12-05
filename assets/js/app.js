@@ -171,6 +171,12 @@
   // ═══════════════════════════════════════════════════════════════════════════
 
   function initAnimations() {
+    // Reduzierte Bewegung gewünscht: keine GSAP-Animationen, Inhalte sofort sichtbar
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.body.classList.add('loaded');
+      return;
+    }
+
     // Prüfe ob GSAP verfügbar ist
     if (!window.gsap) {
       console.warn('GSAP nicht geladen - Animationen deaktiviert');
@@ -1218,12 +1224,12 @@
         }
       } else {
         // Error handling
-        alert('Hoppla! Da gab es ein Problem. Bitte versuchen Sie es erneut.');
+        alert('Hoppla! Da gab es ein Problem. Bitte versuchen Sie es erneut oder schreiben Sie direkt an kontakt@bergmair-digital.at.');
         resetButton();
       }
     } catch (error) {
       console.error('Form submission error:', error);
-      alert('Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung.');
+      alert('Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung oder schreiben Sie direkt an kontakt@bergmair-digital.at.');
       resetButton();
     }
 
@@ -1262,6 +1268,58 @@
         });
       }
     });
+  });
+
+})();
+
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// NAVIGATION & ANFRAGE-HELFER
+// ═══════════════════════════════════════════════════════════════════════════════
+
+(function() {
+  'use strict';
+
+  // Mobiles Menü
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+
+  if (toggle && menu) {
+    const label = toggle.querySelector('.sr-only');
+
+    const setOpen = (open) => {
+      menu.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      if (label) label.textContent = open ? 'Menü schließen' : 'Menü öffnen';
+    };
+
+    toggle.addEventListener('click', () => setOpen(menu.hidden));
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
+
+  // Paket-Buttons wählen das passende Anliegen im Formular vor
+  const select = document.getElementById('kategorie');
+
+  if (select) {
+    document.querySelectorAll('[data-package]').forEach(link => {
+      link.addEventListener('click', () => {
+        const option = Array.from(select.options).find(o => o.value === link.dataset.package);
+        if (option) select.value = option.value;
+      });
+    });
+  }
+
+  // Aktuelles Jahr im Footer
+  document.querySelectorAll('[data-year]').forEach(el => {
+    el.textContent = String(new Date().getFullYear());
   });
 
 })();

@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     
-    <title>Bergmair.Digital | Premium Webentwicklung für den Mittelstand</title>
+    <title>Webdesign Linz & Webentwicklung für KMU | Bergmair.Digital</title>
 
-    <meta name="description" content="Bergmair.Digital – Ihr Partner für leistungsstarke Webseiten in Linz. Maßgeschneiderte Entwicklung, SEO-optimiert & sicher. Jetzt Erstgespräch vereinbaren!">
+    <meta name="description" content="Webdesign aus Linz für KMU in Oberösterreich und ganz Österreich: schnelle, handcodierte Websites ab 690 €, direkt vom Entwickler. Kostenloses Erstgespräch vereinbaren.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Bergmair.Digital">
     
@@ -15,7 +15,7 @@
     
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_AT">
-    <meta property="og:title" content="Bergmair.Digital | Premium Webentwicklung Linz">
+    <meta property="og:title" content="Webdesign & Webentwicklung aus Linz | Bergmair.Digital">
     <meta property="og:description" content="Webseiten, die Besucher zu Kunden machen. Keine Baukästen, sondern echtes Engineering für maximale Performance.">
     <meta property="og:url" content="https://bergmair-digital.at">
     <meta property="og:site_name" content="Bergmair.Digital">
@@ -24,7 +24,7 @@
     <meta property="og:image:height" content="630">
     
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bergmair.Digital | Premium Webentwicklung Linz">
+    <meta name="twitter:title" content="Webdesign & Webentwicklung aus Linz | Bergmair.Digital">
     <meta name="twitter:description" content="Webseiten, die Besucher zu Kunden machen. Keine Baukästen, sondern echtes Engineering.">
     <meta name="twitter:image" content="https://bergmair-digital.at/assets/img/og-image.png">
     
@@ -35,27 +35,37 @@
     <link rel="manifest" href="./assets/site.webmanifest" />
     <meta name="theme-color" content="#1e293b">
 
-    <link rel="preload" href="./assets/css/fonts.css" as="style" onload="this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="./assets/css/fonts.css"></noscript>
+    <link rel="preload" href="./assets/fonts/Outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/Outfit-800.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./assets/css/fonts.css">
 
+    <script>document.documentElement.classList.add('js');</script>
     <style>
-        h1 { font-size: 2.25rem; } /* Simuliert die Tailwind-Größe für Google */
         /* Verhindert den weißen Blitz und das ungestylte Layout */
         html { background-color: #020617; } /* Deine Hintergrundfarbe slate-950 */
-        body { opacity: 0; transition: opacity 0.2s ease-in; }
-        body.loaded { opacity: 1; }
+        /* Einblenden nur mit JavaScript; Fallback nach 2,5 s, falls ein Skript nicht lädt */
+        .js body { opacity: 0; transition: opacity 0.2s ease-in; animation: reveal-fallback 0s linear 2.5s forwards; }
+        .js body.loaded { opacity: 1; }
+        @keyframes reveal-fallback { to { opacity: 1; } }
     </style>
 
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
+        "@type": "ProfessionalService",
+        "@id": "https://bergmair-digital.at/#business",
         "name": "Bergmair.Digital",
-        "description": "Premium Webentwicklung und Webdesign für KMUs in Linz und ganz Österreich. Handcodierte, SEO-optimierte Webseiten mit maximaler Performance.",
+        "description": "Webdesign und Webentwicklung für KMU in Linz, Oberösterreich und ganz Österreich. Handcodierte, SEO-optimierte Websites, CMS-Websites und individuelle Web-Apps.",
         "url": "https://bergmair-digital.at",
         "email": "kontakt@bergmair-digital.at",
         "telephone": "+43 660 2512933",
         "image": "https://bergmair-digital.at/assets/img/og-image.png",
+        "logo": "https://bergmair-digital.at/assets/img/logo-bergmair-digital.png",
+        "founder": {
+            "@type": "Person",
+            "name": "Erik Bergmair",
+            "jobTitle": "Fullstack Developer"
+        },
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Polgarweg 20",
@@ -64,50 +74,70 @@
             "addressRegion": "Oberösterreich",
             "addressCountry": "AT"
         },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "48.3069",
-            "longitude": "14.2858"
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Austria"
-        },
-        "serviceType": ["Webentwicklung", "Webdesign", "SEO-Optimierung", "WordPress Entwicklung", "Web-App Entwicklung"],
+        "areaServed": [
+            { "@type": "City", "name": "Linz" },
+            { "@type": "State", "name": "Oberösterreich" },
+            { "@type": "Country", "name": "Österreich" }
+        ],
+        "sameAs": ["https://www.instagram.com/bergmair.digital/"],
+        "knowsLanguage": "de",
+        "serviceType": ["Webdesign", "Webentwicklung", "SEO-Optimierung", "CMS-Websites", "Web-App Entwicklung"],
         "priceRange": "€€"
     }
     </script>
     
-    <link rel="preload" href="./assets/css/styles.css" as="style" onload="this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="./assets/css/styles.css"></noscript>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="stylesheet" href="./assets/css/tailwind.css">
 
     
 </head>
 <body class="bg-slate-950 text-slate-200 selection:bg-orange-500 selection:text-white overflow-x-hidden">
 
-    <nav class="fixed w-full z-50 top-0 start-0 border-b border-white/5 bg-slate-950/80 backdrop-blur-md">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-orange-600 focus:text-white focus:font-semibold">Zum Inhalt springen</a>
+
+    <nav aria-label="Hauptnavigation" class="fixed w-full z-50 top-0 start-0 border-b border-white/5 bg-slate-950/80 backdrop-blur-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
-                <a href="#" class="flex items-center group">
+                <a href="#" class="flex items-center group" aria-label="Bergmair.Digital – zum Seitenanfang">
                     <span class="text-2xl font-extrabold tracking-tighter text-white">
                         Bergmair<span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-600 group-hover:to-orange-400 transition-all">.Digital</span>
                     </span>
                 </a>
-                
+
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="#vorteile" class="text-sm font-medium text-slate-300 hover:text-white transition">Kompetenz</a>
-                    <a href="#leistungen" class="text-sm font-medium text-slate-300 hover:text-white transition">Lösungen</a>
                     <a href="#portfolio" class="text-sm font-medium text-slate-300 hover:text-white transition">Referenzen</a>
+                    <a href="#leistungen" class="text-sm font-medium text-slate-300 hover:text-white transition">Pakete &amp; Preise</a>
+                    <a href="#faq" class="text-sm font-medium text-slate-300 hover:text-white transition">FAQ</a>
                     <a href="#kontakt" class="px-5 py-2.5 rounded-full bg-white/5 border border-white/10 hover:bg-orange-600 hover:border-orange-500 text-white text-sm font-semibold transition-all duration-300 hover:shadow-[0_0_15px_rgba(234,88,12,0.3)]">
                         Erstgespräch vereinbaren
                     </a>
                 </div>
+
+                <div class="flex md:hidden items-center gap-2">
+                    <a href="#kontakt" class="px-4 py-2 rounded-full bg-orange-700 hover:bg-orange-600 text-white text-sm font-semibold transition">Anfrage</a>
+                    <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="p-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/5 transition">
+                        <span class="sr-only">Menü öffnen</span>
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" hidden class="md:hidden border-t border-white/5 bg-slate-950/95 backdrop-blur-md">
+            <div class="px-4 py-4 flex flex-col gap-1">
+                <a href="#vorteile" class="px-3 py-3 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/5">Kompetenz</a>
+                <a href="#portfolio" class="px-3 py-3 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/5">Referenzen</a>
+                <a href="#leistungen" class="px-3 py-3 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/5">Pakete &amp; Preise</a>
+                <a href="#ablauf" class="px-3 py-3 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/5">Ablauf</a>
+                <a href="#faq" class="px-3 py-3 rounded-lg text-base font-medium text-slate-200 hover:text-white hover:bg-white/5">Häufige Fragen</a>
+                <a href="#kontakt" class="mt-2 px-3 py-3 rounded-lg text-center text-base font-bold text-white bg-gradient-to-r from-orange-600 to-amber-600">Kostenloses Erstgespräch</a>
             </div>
         </div>
     </nav>
 
-    <main>
-        <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden border-b border-white/5">
+    <main id="main">
+        <section class="relative pt-28 sm:pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden border-b border-white/5">
             
             <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full z-0 pointer-events-none">
                 <div class="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-orange-600/20 rounded-full blur-[100px] animate-glow"></div>
@@ -116,38 +146,43 @@
 
             <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
                 
-                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-slate-300 text-sm font-medium mb-8 hover:border-orange-500/50 transition cursor-default shadow-lg shadow-black/50">
-                    <span class="flex h-2 w-2 relative">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-slate-300 text-sm font-medium mb-6 sm:mb-8 hover:border-orange-500/50 transition cursor-default shadow-lg shadow-black/50">
+                    <span class="flex h-2 w-2 relative" aria-hidden="true">
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                         <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
                     </span>
-                    <span>Maximale Google-Performance ohne Kompromisse</span>
+                    <span>Webdesign &amp; Webentwicklung aus Linz</span>
                 </div>
 
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white mb-8 leading-tight">
+                <h1 class="text-[2.5rem] sm:text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white mb-6 sm:mb-8 leading-tight">
                     Premium Webentwicklung. <br>
                     <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-500 to-orange-600">
                         Ohne Agentur-Preisschild.
                     </span>
                 </h1>
 
-                <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-2xl mx-auto leading-relaxed">
-                    Maßgeschneiderte Weblösungen für Österreichs Mittelstand. Als Ihr Partner für Premium Webentwicklung arbeite ich bewusst ohne Agentur-Preisschild, sondern direkt mit Ihnen zusammen.
-                    Ich biete Ihnen technische Exzellenz, direkte Kommunikation und Webseiten, die Besucher zuverlässig in Kunden verwandeln.
-                    <span class="block mt-4 text-orange-500 font-bold text-xl md:text-2xl">
+                <p class="text-lg md:text-xl text-slate-200 mb-8 sm:mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Websites für Österreichs KMU – handcodiert, schnell und auf Anfragen ausgerichtet. Sie arbeiten direkt mit dem Entwickler, ohne Umwege über Account-Manager.
+                    <span class="hidden sm:block mt-4 text-orange-500 font-bold text-xl md:text-2xl">
                         Investieren Sie in Qualität, die bleibt.
                     </span>
                 </p>
 
-                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-20">
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-6">
                     <a href="#kontakt" class="inline-flex justify-center items-center px-8 py-4 text-base font-bold rounded-full text-white bg-gradient-to-r from-orange-600 to-amber-600 hover:shadow-[0_0_30px_rgba(234,88,12,0.4)] transition-all duration-300 transform hover:-translate-y-1">
                         Kostenloses Erstgespräch sichern
-                        <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
                     </a>
                     <a href="#portfolio" class="inline-flex justify-center items-center px-8 py-4 text-base font-bold rounded-full text-white bg-slate-900 border border-slate-700 hover:border-slate-500 hover:bg-slate-800 transition-all duration-300">
                         Referenzen ansehen
                     </a>
                 </div>
+
+                <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-slate-300 mb-20">
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Antwort innerhalb von 24 Stunden</li>
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Kostenlos &amp; unverbindlich</li>
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Pakete ab 690 €</li>
+                </ul>
 
                 <div class="relative max-w-4xl mx-auto mt-10">
                     
@@ -167,45 +202,34 @@
                         </div>
                     </div>
 
-                    <div class="relative z-10 bg-slate-900 rounded-xl border-4 border-slate-800 shadow-2xl overflow-hidden transform transition hover:scale-[1.01] duration-500 group">
+                    <a href="/referenzen/friseur-worbis" class="block relative z-10 bg-slate-900 rounded-xl border-4 border-slate-800 shadow-2xl overflow-hidden transform transition hover:scale-[1.01] duration-500 group focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                         <div class="bg-slate-950 px-4 py-3 flex items-center justify-between border-b border-slate-800">
-                            <div class="flex gap-2">
+                            <div class="flex gap-2" aria-hidden="true">
                                 <div class="w-3 h-3 rounded-full bg-slate-700 group-hover:bg-red-500/80 transition"></div>
                                 <div class="w-3 h-3 rounded-full bg-slate-700 group-hover:bg-yellow-500/80 transition"></div>
                                 <div class="w-3 h-3 rounded-full bg-slate-700 group-hover:bg-green-500/80 transition"></div>
                             </div>
-                            <div class="bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full flex items-center gap-2 border border-slate-800">
-                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
-                                ihr-unternehmen.at
+                            <div class="bg-slate-900 text-slate-400 text-xs px-3 py-1 rounded-full flex items-center gap-2 border border-slate-800">
+                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                                friseurworbis.at
                             </div>
                         </div>
 
-                        <div class="bg-slate-900 relative aspect-video flex flex-col items-center justify-center overflow-hidden">
-                            <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-black"></div>
-                            
-                            <div class="relative text-center z-10">
-                                                    <img 
-                                                        src="./assets/img/logo-bergmair-digital.png" 
-                                                        alt="Bergmair.Digital Logo" 
-                                                        width="400" 
-                                                        height="56" 
-                                                        class="hero-logo-img h-16 md:h-24 w-auto mx-auto mb-8 object-contain drop-shadow-xl"
-                                                    >
-                                <button class="bg-orange-600 text-white text-sm font-bold px-6 py-2 rounded-full hover:bg-orange-500 shadow-lg shadow-orange-500/20 transition cursor-default">Produkt ansehen</button>
-                            </div>
-                            
-                            <div class="absolute -inset-full top-0 block h-full w-1/2 -skew-x-12 bg-gradient-to-r from-transparent to-white opacity-10 group-hover:animate-shine"></div>
+                        <div class="bg-slate-900 relative aspect-video overflow-hidden">
+                            <img src="/assets/img/referenzen/friseur-worbis/hero-960.webp" alt="Referenzprojekt: Startseite der Website von Friseur Worbis in Linz-Ebelsberg – zur Fallstudie" width="960" height="600" decoding="async" class="absolute inset-0 w-full h-full object-cover object-top">
+
+                            <div class="absolute -inset-full top-0 block h-full w-1/2 -skew-x-12 bg-gradient-to-r from-transparent to-white opacity-10 group-hover:animate-shine" aria-hidden="true"></div>
                         </div>
 
-                    </div>
+                    </a>
 
                     <div class="absolute -bottom-6 -right-4 md:-right-10 z-20 bg-slate-800/90 backdrop-blur-md border border-slate-700 p-4 rounded-xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.5)] flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
-                        <div class="bg-orange-500/20 p-2 rounded-lg text-orange-400">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        <div class="bg-orange-500/20 p-2 rounded-lg text-orange-400" aria-hidden="true">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                         </div>
-                        <div>
-                            <div class="text-xs text-slate-200 uppercase tracking-wider font-bold">Neue Anfragen</div>
-                            <div class="text-white font-bold text-lg text-orange-400">Steigend 📈</div>
+                        <div class="text-left">
+                            <div class="text-xs text-slate-200 uppercase tracking-wider font-bold">Referenz</div>
+                            <div class="font-bold text-lg text-orange-400">Friseur in Linz</div>
                         </div>
                     </div>
 
@@ -217,7 +241,7 @@
 
         <section class="py-10 border-b border-white/5 bg-slate-950 relative z-30">
             <div class="text-center mb-6">
-                <p class="text-sm font-semibold text-slate-500 uppercase tracking-widest">Powered by Modern Tech</p>
+                <p class="text-sm font-semibold text-slate-400 uppercase tracking-widest">Powered by Modern Tech</p>
             </div>
             
             <div class="marquee-container overflow-hidden whitespace-nowrap relative max-w-6xl mx-auto px-4">
@@ -225,19 +249,19 @@
                 <div class="absolute top-0 right-0 w-20 h-full bg-gradient-to-l from-slate-950 to-transparent z-10"></div>
 
                 <div class="marquee-content inline-flex items-center gap-12 text-slate-200 font-bold text-xl">
-                    <span class="flex items-center gap-2"><span class="text-orange-500">⚡</span> HTML5 & CSS3</span>
-                    <span class="flex items-center gap-2"><span class="text-sky-400">⚛</span> Astro Framework</span>
-                    <span class="flex items-center gap-2"><span class="text-blue-500">🌊</span> Tailwind CSS</span>
-                    <span class="flex items-center gap-2"><span class="text-yellow-400">★</span> Google SEO</span>
-                    <span class="flex items-center gap-2"><span class="text-green-500">🔒</span> HTTPS Secure</span>
-                    <span class="flex items-center gap-2"><span class="text-white">▲</span> Vercel Hosting</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-orange-500">⚡</span> HTML5 & CSS3</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-sky-400">⚛</span> Astro Framework</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-blue-500">🌊</span> Tailwind CSS</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-yellow-400">★</span> Google SEO</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-green-500">🔒</span> HTTPS Secure</span>
+                    <span class="flex items-center gap-2"><span aria-hidden="true" class="text-white">▲</span> Vercel Hosting</span>
                     
-                    <span class="flex items-center gap-2"><span class="text-orange-500">⚡</span> HTML5 & CSS3</span>
-                    <span class="flex items-center gap-2"><span class="text-sky-400">⚛</span> Astro Framework</span>
-                    <span class="flex items-center gap-2"><span class="text-blue-500">🌊</span> Tailwind CSS</span>
-                    <span class="flex items-center gap-2"><span class="text-yellow-400">★</span> Google SEO</span>
-                    <span class="flex items-center gap-2"><span class="text-green-500">🔒</span> HTTPS Secure</span>
-                    <span class="flex items-center gap-2"><span class="text-white">▲</span> Vercel Hosting</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-orange-500">⚡</span> HTML5 & CSS3</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-sky-400">⚛</span> Astro Framework</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-blue-500">🌊</span> Tailwind CSS</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-yellow-400">★</span> Google SEO</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-green-500">🔒</span> HTTPS Secure</span>
+                    <span class="flex items-center gap-2" aria-hidden="true"><span class="text-white">▲</span> Vercel Hosting</span>
                 </div>
             </div>
         </section>
@@ -263,7 +287,7 @@
                     
                     <div class="bg-slate-900/50 backdrop-blur-sm border border-slate-800 p-8 rounded-2xl hover:border-orange-500/40 transition duration-300 group">
                         <div class="w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-500/20 transition">
-                            <svg class="w-7 h-7 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <svg class="w-7 h-7 text-orange-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-3">Performance als Wirtschaftsfaktor</h3>
                         <p class="text-slate-200 leading-relaxed">
@@ -274,7 +298,7 @@
 
                     <div class="bg-slate-900/50 backdrop-blur-sm border border-slate-800 p-8 rounded-2xl hover:border-orange-500/40 transition duration-300 group">
                         <div class="w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-500/20 transition">
-                            <svg class="w-7 h-7 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                            <svg class="w-7 h-7 text-orange-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-3">Nachhaltige Technologie</h3>
                         <p class="text-slate-200 leading-relaxed">
@@ -284,7 +308,7 @@
 
                     <div class="bg-slate-900/50 backdrop-blur-sm border border-slate-800 p-8 rounded-2xl hover:border-orange-500/40 transition duration-300 group">
                         <div class="w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 group-hover:bg-orange-500/20 transition">
-                            <svg class="w-7 h-7 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 005.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <svg class="w-7 h-7 text-orange-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 005.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-3">Chefsache & Transparenz</h3>
                         <p class="text-slate-200 leading-relaxed">
@@ -312,8 +336,8 @@
                         </p>
                     </div>
                     <a href="#kontakt" class="hidden md:inline-flex items-center text-white font-semibold hover:text-orange-500 transition group">
-                        Kostenloses Mockup anfragen
-                        <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        Eigenes Projekt besprechen
+                        <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>
                 </div>
 
@@ -432,68 +456,68 @@
 
                     <div class="bg-slate-950 border border-slate-800 rounded-2xl p-8 hover:border-orange-500/30 transition duration-300 group relative overflow-hidden">
                         <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
-                            <span class="text-6xl">01</span>
+                            <span class="text-6xl" aria-hidden="true">01</span>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-2">Business Starter</h3>
                         <p class="text-slate-200 mb-6 h-12">Professionelle Sichtbarkeit für KMUs, die endlich online gefunden werden wollen.</p>
                         <div class="text-3xl font-bold text-orange-500 mb-6">
-                            ab 690 € <span class="text-sm text-slate-500 font-normal">einmalig</span>
+                            ab 690 € <span class="text-sm text-slate-400 font-normal">einmalig</span>
                         </div>
                         
                         <ul class="space-y-4 mb-8 text-slate-300">
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>One-Pager:</strong> Alles Wichtige auf einen Blick</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Extrem schnell:</strong> Handgecodet</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Rechtssicher:</strong> Inkl. Impressum & Datenschutz</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Mobil optimiert & lokale SEO-Basics</span>
                             </li>
                         </ul>
-                        <a href="#kontakt" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Business Starter anfragen</a>
+                        <a href="#kontakt" data-package="Business Starter" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Business Starter anfragen</a>
                     </div>
 
                     <div class="bg-slate-950 border border-slate-800 rounded-2xl p-8 hover:border-orange-500/30 transition duration-300 group relative overflow-hidden">
                         <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
-                            <span class="text-6xl">02</span>
+                            <span class="text-6xl" aria-hidden="true">02</span>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-2">Corporate Pro</h3>
                         <p class="text-slate-200 mb-6 h-12">Ideal für wachsende Unternehmen mit mehreren Dienstleistungsbereichen.</p>
                         <div class="text-3xl font-bold text-orange-500 mb-6">
-                            ab 1.490 € <span class="text-sm text-slate-500 font-normal">einmalig</span>
+                            ab 1.490 € <span class="text-sm text-slate-400 font-normal">einmalig</span>
                         </div>
                         
                         <ul class="space-y-4 mb-8 text-slate-300">
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Bis zu 5 Unterseiten</strong> (Leistungen, Über uns...)</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Erweitertes SEO:</strong> Für bessere Google-Platzierung</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>High-Performance Bilder-Optimierung (WebP)</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-green-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Skalierbares Design-System</span>
                             </li>
                         </ul>
-                        <a href="#kontakt" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Corporate Pro anfragen</a>
+                        <a href="#kontakt" data-package="Corporate Pro" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Corporate Pro anfragen</a>
                     </div>
 
                     <div class="bg-gradient-to-br from-slate-900 to-slate-800 border border-orange-500/50 rounded-2xl p-8 transform md:-translate-y-4 shadow-2xl shadow-orange-900/20 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">BELIEBT</div>
+                        <div class="absolute top-0 right-0 bg-orange-700 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">EMPFEHLUNG</div>
                         <h3 class="text-2xl font-bold text-white mb-2">CMS Website</h3>
                         <p class="text-slate-300 mb-6 min-h-12">Für Unternehmen, die Inhalte und News einfach selbst pflegen möchten. Komplexe Prozesse und individuelle Funktionen werden separat angeboten.</p>
                         <div class="text-3xl font-bold text-orange-400 mb-6">
@@ -502,61 +526,61 @@
                         
                         <ul class="space-y-4 mb-8 text-slate-200">
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Passendes CMS:</strong> Auf Basis eines bewährten Systems</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span><strong>Admin-Bereich:</strong> Einfache Selbstverwaltung</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Kurze Einschulung & saubere Grundkonfiguration</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Erweiterbar für News, Referenzen oder Teamseiten</span>
                             </li>
                         </ul>
-                        <a href="#kontakt" class="block w-full py-3 rounded-lg bg-orange-600 text-center text-white font-bold hover:bg-orange-700 transition shadow-lg shadow-orange-600/20">Jetzt anfragen</a>
+                        <a href="#kontakt" data-package="CMS Website" class="block w-full py-3 rounded-lg bg-orange-700 text-center text-white font-bold hover:bg-orange-600 transition shadow-lg shadow-orange-600/20">CMS Website anfragen</a>
                     </div>
 
                     <div class="bg-slate-950 border border-slate-800 rounded-2xl p-8 hover:border-indigo-500/50 transition duration-300 group relative overflow-hidden">
                         <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
-                            <span class="text-6xl">04</span>
+                            <span class="text-6xl" aria-hidden="true">04</span>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-2">Individuelle Software</h3>
                         <p class="text-slate-200 mb-6 h-12">Buchungssysteme, Kalkulatoren oder Datenbanken. Maßgeschneiderte Web-Apps.</p>
                         
                         <div class="text-3xl font-bold text-indigo-300 mb-6">
-                            auf Anfrage <span class="text-sm text-slate-500 font-normal">nach Aufwand</span>
+                            auf Anfrage <span class="text-sm text-slate-400 font-normal">nach Aufwand</span>
                         </div>
                         
                         <ul class="space-y-4 mb-8 text-slate-300">
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                                 <span><strong>Fullstack Entwicklung:</strong> Modernes Backend (Java/JS)</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Datenbank-Anbindung & Login-Systeme</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Abbildung komplexer Geschäftsprozesse</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <svg class="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                                 <span>Skalierbare Cloud-Architektur</span>
                             </li>
                         </ul>
-                        <a href="#kontakt" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Individuelles Angebot</a>
+                        <a href="#kontakt" data-package="Individuelle Software" class="block w-full py-3 rounded-lg border border-slate-700 text-center text-white hover:bg-slate-800 transition">Individuelles Angebot anfragen</a>
                     </div>
 
                 </div>
                 
                 <div class="mt-12 text-center">
-                    <p class="text-slate-500 text-sm">
+                    <p class="text-slate-400 text-sm">
                         * Alle angegebenen Preise sind Endpreise gemäß Kleinunternehmerregelung. Es wird keine Umsatzsteuer ausgewiesen. <br>
                         Externe Kosten wie Domain, Hosting, E-Mail-Postfächer oder kostenpflichtige Drittanbieter-Dienste werden separat direkt vom jeweiligen Anbieter verrechnet. <br>
                         Wartung, laufende Inhaltsänderungen und Erweiterungen sind nicht im Projektpreis enthalten und können bei Bedarf separat vereinbart werden.
@@ -580,10 +604,11 @@
                             
                             <img 
                                 src="./assets/img/me.webp" 
-                                alt="Erik Bergmair" 
+                                alt="Porträt von Erik Bergmair, Gründer von Bergmair.Digital" 
                                 width="800" 
                                 height="1063" 
-                                fetchpriority="high" 
+                                loading="lazy" 
+                                decoding="async" 
                                 class="about-me-img absolute inset-0 w-full h-full object-cover object-center transition duration-700 group-hover:scale-105"
                             >
                             
@@ -619,16 +644,135 @@
 
                         <div class="grid grid-cols-2 gap-6 mt-10 border-t border-slate-800 pt-8">
                             <div>
-                                <div class="text-2xl font-bold text-white mb-1">100% Fokus</div>
-                                <div class="text-sm text-slate-500">Unabhängige Beratung</div>
+                                <div class="text-2xl font-bold text-white mb-1">Linz, OÖ</div>
+                                <div class="text-sm text-slate-400">Für KMU in ganz Österreich</div>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-white mb-1">Direct Line</div>
-                                <div class="text-sm text-slate-500">Persönlicher Support</div>
+                                <div class="text-2xl font-bold text-white mb-1">Direkter Draht</div>
+                                <div class="text-sm text-slate-400">Ein Ansprechpartner vom Erstgespräch bis zum Livegang</div>
                             </div>
                         </div>
                     </div>
 
+                </div>
+            </div>
+        </section>
+
+        <section id="ablauf" class="py-24 bg-slate-900 relative border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                        So läuft Ihr Projekt ab. <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-600">In vier Schritten.</span>
+                    </h2>
+                    <p class="text-slate-200 text-lg">
+                        Klare Schritte, ein Ansprechpartner und keine versteckten Posten – vom ersten Gespräch bis zum Livegang.
+                    </p>
+                </div>
+
+                <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 list-none p-0 m-0">
+                    <li class="bg-slate-950 border border-slate-800 rounded-2xl p-6 mb-0">
+                        <div class="text-orange-500 font-extrabold text-3xl mb-4" aria-hidden="true">01</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Erstgespräch</h3>
+                        <p class="text-slate-300 leading-relaxed">Sie beschreiben kurz Ihr Vorhaben. Innerhalb von 24 Stunden erhalten Sie eine erste Einschätzung – kostenlos und unverbindlich.</p>
+                    </li>
+                    <li class="bg-slate-950 border border-slate-800 rounded-2xl p-6 mb-0">
+                        <div class="text-orange-500 font-extrabold text-3xl mb-4" aria-hidden="true">02</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Angebot</h3>
+                        <p class="text-slate-300 leading-relaxed">Sie erhalten ein Angebot auf Basis der Pakete. Externe Kosten wie Domain und Hosting laufen direkt über den jeweiligen Anbieter.</p>
+                    </li>
+                    <li class="bg-slate-950 border border-slate-800 rounded-2xl p-6 mb-0">
+                        <div class="text-orange-500 font-extrabold text-3xl mb-4" aria-hidden="true">03</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Umsetzung</h3>
+                        <p class="text-slate-300 leading-relaxed">Design und Entwicklung aus einer Hand. Sie sprechen direkt mit dem Entwickler – ohne „Stille Post“ über Account-Manager.</p>
+                    </li>
+                    <li class="bg-slate-950 border border-slate-800 rounded-2xl p-6 mb-0">
+                        <div class="text-orange-500 font-extrabold text-3xl mb-4" aria-hidden="true">04</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Livegang</h3>
+                        <p class="text-slate-300 leading-relaxed">Ihre Website geht online – mobil optimiert und mit Impressum &amp; Datenschutz. Wartung und Erweiterungen sind bei Bedarf separat möglich.</p>
+                    </li>
+                </ol>
+
+                <div class="mt-12 text-center">
+                    <a href="#kontakt" class="inline-flex items-center text-white font-semibold hover:text-orange-500 transition group">
+                        Mit Schritt 1 starten
+                        <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-24 bg-slate-950 relative border-t border-white/5">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                        Häufige Fragen. <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-600">Klare Antworten.</span>
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Was kostet eine Website bei Ihnen?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Ein One-Pager (Business Starter) startet ab 690 €, eine Website mit bis zu 5 Unterseiten (Corporate Pro) ab 1.490 € und eine CMS-Website ab 1.990 €. Individuelle Software wird nach Aufwand angeboten. Alle Preise sind Endpreise gemäß Kleinunternehmerregelung, es wird keine Umsatzsteuer ausgewiesen.
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Welche laufenden Kosten kommen dazu?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Domain, Hosting, E-Mail-Postfächer und eventuelle kostenpflichtige Drittanbieter-Dienste werden direkt vom jeweiligen Anbieter verrechnet. Wartung, laufende Inhaltsänderungen und Erweiterungen sind nicht im Projektpreis enthalten und können bei Bedarf separat vereinbart werden.
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Kann ich Inhalte später selbst ändern?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Ja, mit der CMS-Website: Sie erhalten einen Admin-Bereich und eine kurze Einschulung, damit Sie Inhalte und News selbst pflegen können. Bei den Paketen Business Starter und Corporate Pro können Änderungen bei Bedarf separat vereinbart werden.
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Wird meine Website bei Google gefunden?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Jede Website wird technisch sauber, schnell und mobil optimiert umgesetzt – mit lokalen SEO-Grundlagen, beim Paket Corporate Pro mit erweitertem SEO. Das schafft die Basis für gute Platzierungen. Bestimmte Rankings kann niemand seriös garantieren.
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Arbeiten Sie nur mit Unternehmen aus Linz?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Nein. Bergmair.Digital sitzt in Linz und betreut KMU in Oberösterreich und ganz Österreich.
+                        </div>
+                    </details>
+
+                    <details class="group bg-slate-900 border border-slate-800 rounded-xl open:border-orange-500/40 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 text-left text-lg font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-xl">
+                            Mit wem arbeite ich zusammen?
+                            <svg class="w-5 h-5 flex-shrink-0 text-orange-500 transition group-open:rotate-45" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-300 leading-relaxed">
+                            Direkt mit mir, Erik Bergmair. Ich bin Ihr Ansprechpartner von der ersten Anfrage bis zum Livegang – ohne Weitergabe an Account-Manager.
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
@@ -639,7 +783,7 @@
             <div class="max-w-4xl mx-auto px-4 relative z-10">
                 
                 <div class="text-center mb-12">
-                    <h2 class="text-4xl font-bold text-white mb-4">Starten Sie Ihr Projekt 🚀</h2>
+                    <h2 class="text-4xl font-bold text-white mb-4">Starten Sie Ihr Projekt <span aria-hidden="true">🚀</span></h2>
                     <p class="text-slate-200">
                         Beschreiben Sie kurz Ihr Vorhaben. Ich melde mich innerhalb von 24 Stunden mit einer ersten Einschätzung – kostenlos und unverbindlich.
                     </p>
@@ -649,47 +793,62 @@
                     <form id="contact-form" action="https://formspree.io/f/mlgeozzr" method="POST" class="space-y-6">
                         
                     <input type="hidden" name="_next" value="https://bergmair-digital.at/pages/success.html">
-                    <input type="text" name="_gotcha" style="display:none" />
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
                         <div class="grid md:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-sm font-medium text-slate-200 mb-2">Ihr Name</label>
-                                <input type="text" name="Name" required placeholder="Max Mustermann" class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-600">
+                                <label for="name" class="block text-sm font-medium text-slate-200 mb-2">Ihr Name</label>
+                                <input id="name" type="text" name="Name" required autocomplete="name" placeholder="Max Mustermann" class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-500">
                             </div>
                             <div>
-                                <label class="block text-sm font-medium text-slate-200 mb-2">Ihre E-Mail</label>
-                                <input type="email" name="Email" required placeholder="max@firma.at" class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-600">
+                                <label for="email" class="block text-sm font-medium text-slate-200 mb-2">Ihre E-Mail</label>
+                                <input id="email" type="email" name="Email" required autocomplete="email" placeholder="max@firma.at" class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-500">
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="telefon" class="block text-sm font-medium text-slate-200 mb-2">Telefon <span class="text-slate-400 font-normal">(optional, für Rückruf)</span></label>
+                                <input id="telefon" type="tel" name="Telefon" autocomplete="tel" placeholder="+43 …" class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-500">
+                            </div>
+
+                            <div>
+                                <label for="kategorie" class="block text-sm font-medium text-slate-200 mb-2">Worum geht es?</label>
+                                <select id="kategorie" name="Kategorie" class="w-full bg-slate-950 border border-slate-800 text-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition">
+                                    <option value="Noch offen – bitte beraten">Noch offen – bitte beraten</option>
+                                    <option value="Business Starter">Business Starter (One-Pager, ab 690 €)</option>
+                                    <option value="Corporate Pro">Corporate Pro (bis 5 Unterseiten, ab 1.490 €)</option>
+                                    <option value="CMS Website">CMS Website (ab 1.990 €)</option>
+                                    <option value="Individuelle Software">Individuelle Software / Web-App</option>
+                                    <option value="Bestehende Website / WordPress">Bestehende Website / WordPress</option>
+                                    <option value="Allgemeine Frage">Ich habe eine allgemeine Frage</option>
+                                </select>
                             </div>
                         </div>
 
                         <div>
-                            <label for="kategorie" class="block text-sm font-medium text-slate-200 mb-2">Worum geht es?</label>
-                            <select id="kategorie" name="Kategorie" class="w-full bg-slate-950 border border-slate-800 text-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition">
-                                <option>Neue Webseite (Business Starter/Pro)</option>
-                                <option>Web-App / Individuelle Software</option>
-                                <option>WordPress Projekt</option>
-                                <option>Ich habe eine allgemeine Frage</option>
-                            </select>
-                        </div>
-
-                        <div>
-                            <label class="block text-sm font-medium text-slate-200 mb-2">Ihre Nachricht</label>
-                            <textarea name="Nachricht" rows="4" required placeholder="Kurze Beschreibung Ihres Vorhabens..." class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-600"></textarea>
+                            <label for="nachricht" class="block text-sm font-medium text-slate-200 mb-2">Ihre Nachricht</label>
+                            <textarea id="nachricht" name="Nachricht" rows="4" required aria-describedby="nachricht-hinweis" placeholder="Kurze Beschreibung Ihres Vorhabens..." class="w-full bg-slate-950 border border-slate-800 text-white rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition placeholder-slate-500"></textarea>
+                            <p id="nachricht-hinweis" class="mt-2 text-sm text-slate-400">Hilfreich: Branche, bestehende Website (falls vorhanden), gewünschter Umfang und Zeitrahmen.</p>
                         </div>
 
                         <button type="submit" id="submit-btn" class="w-full bg-gradient-to-r from-orange-600 to-amber-600 text-white font-bold text-lg py-4 rounded-lg hover:shadow-[0_0_20px_rgba(234,88,12,0.4)] transition transform hover:-translate-y-1">
                             Unverbindlich anfragen
                         </button>
                         
-                        <p class="text-center text-xs text-slate-600 mt-4">
-                            Ihre Daten werden streng vertraulich behandelt. Keine Weitergabe an Dritte.
+                        <p class="text-center text-xs text-slate-400 mt-4">
+                            Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet. Der Versand erfolgt über den Formulardienst Formspree. Mehr dazu in der <a href="./pages/datenschutz.html" class="underline hover:text-white">Datenschutzerklärung</a>.
                         </p>
                     </form>
                 </div>
 
                 <div class="mt-12 text-center space-y-2">
-                    <p class="text-slate-500">Lieber direkt per E-Mail?</p>
-                    <a href="mailto:kontakt@bergmair-digital.at" class="text-xl font-bold text-white hover:text-orange-500 transition">kontakt@bergmair-digital.at</a>
+                    <p class="text-slate-400">Lieber direkt per E-Mail oder Telefon?</p>
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-x-8 gap-y-2">
+                        <a href="mailto:kontakt@bergmair-digital.at" class="text-xl font-bold text-white hover:text-orange-500 transition">kontakt@bergmair-digital.at</a>
+                        <a href="tel:+436602512933" class="text-xl font-bold text-white hover:text-orange-500 transition">+43 660 2512933</a>
+                    </div>
+                    <p class="text-sm text-slate-400">Erik Bergmair · Bergmair.Digital · Polgarweg 20, 4030 Linz</p>
                 </div>
 
             </div>
@@ -700,8 +859,8 @@
     <footer class="bg-slate-950 border-t border-slate-900 py-12 text-sm">
         <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
             
-            <div class="text-slate-500">
-                &copy; 2025 Bergmair.Digital Webentwicklung. <br class="md:hidden">Made with passion & caffeine.
+            <div class="text-slate-400">
+                &copy; <span data-year>2026</span> Bergmair.Digital · Webdesign &amp; Webentwicklung in Linz. <br class="md:hidden">Made with passion &amp; caffeine.
             </div>
 
             <div class="flex items-center gap-8">
@@ -709,7 +868,7 @@
                 <a href="./pages/datenschutz.html" class="text-slate-200 hover:text-white transition">Datenschutz</a>
                 <a href="./pages/agb.html" class="text-slate-200 hover:text-white transition">AGB</a>
                 <a href="https://www.instagram.com/bergmair.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-slate-200 hover:text-orange-500 transition">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                         <rect x="3" y="3" width="18" height="18" rx="5" stroke-linecap="round" stroke-linejoin="round"></rect>
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path>
                         <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 7.5h.01"></path>
@@ -720,9 +879,8 @@
         </div>
     </footer>
     
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
         <script src="./assets/js/app.js" defer></script>
 
         <script data-goatcounter="https://bergmair-digital.goatcounter.com/count"
