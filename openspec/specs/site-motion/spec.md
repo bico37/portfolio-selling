@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change native-motion. Update Purpose after archive.
+Defines how pages animate: dependency-free reveals and scroll effects that never block first paint, fire at a consistent trigger line, stay smooth while scrolling and respect reduced motion.
 
 ## Requirements
 
