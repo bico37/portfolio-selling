@@ -1,8 +1,8 @@
 ## 1. P1 Motion engine (owner: worker engine)
-- [ ] 1.1 Create `assets/css/motion.css` with reveal, hero, parallax, glow, hover, nav, failsafe and reduced-motion rules per design contract
-- [ ] 1.2 Create `assets/js/motion.js` (reveal observer, groups, marquee pause, nav sentinel, reduced motion)
-- [ ] 1.3 Remove GSAP animation code from `assets/js/app.js`, keep form, menu, package preselect and year logic
-- [ ] 1.4 Remove obsolete keyframes from `assets/css/styles.css` (keep marquee)
+- [x] 1.1 Create `assets/css/motion.css` with reveal, hero, parallax, glow, hover, nav, failsafe and reduced-motion rules per design contract
+- [x] 1.2 Create `assets/js/motion.js` (reveal observer, groups, marquee pause, nav sentinel, reduced motion)
+- [x] 1.3 Remove GSAP animation code from `assets/js/app.js`, keep form, menu, package preselect and year logic
+- [x] 1.4 Remove obsolete keyframes from `assets/css/styles.css` (keep marquee)
 
 ## 2. P2 Homepage markup (owner: worker home)
 - [x] 2.1 Remove body opacity gate and the GSAP/ScrollTrigger script tags; load motion.css and motion.js

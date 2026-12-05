@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Native Motion - nur transform/opacity, kein JS pro Frame.
+   Vertrag: openspec/changes/native-motion/design.md
+   ========================================================================== */
+
+:root {
+  --mo-dist: 24px;
+  --mo-dur: 600ms;
+  --mo-ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+@media (max-width: 767px) {
+  :root { --mo-dist: 16px; }
+}
+
+/* --- Reveal: Ausgangszustand (nur mit JS-Klasse, nur bis .is-in) --- */
+html.js [data-reveal]:not(.is-in) {
+  opacity: 0;
+  translate: 0 var(--mo-dist);
+}
+html.js [data-reveal="fade"]:not(.is-in)  { translate: none; }
+html.js [data-reveal="scale"]:not(.is-in) { translate: none; scale: .96; }
+html.js [data-reveal="left"]:not(.is-in)  { translate: calc(var(--mo-dist) * -1) 0; }
+html.js [data-reveal="right"]:not(.is-in) { translate: var(--mo-dist) 0; }
+
+html.js [data-reveal] {
+  transition-property: opacity, translate, scale;
+  transition-duration: var(--mo-dur);
+  transition-timing-function: var(--mo-ease);
+  /* Stagger in Gruppen: max. 6 Stufen = 420 ms */
+  transition-delay: calc(min(var(--mo-i, 0), 6) * 70ms);
+}
+/* Schon beim Laden sichtbar: ohne Verzoegerung einblenden */
+html.js [data-reveal].mo-now { transition-delay: 0s; }
+
+/* Failsafe: JS nicht gestartet -> nach 1,5 s trotzdem sichtbar */
+html.js:not(.motion-ready) [data-reveal]:not(.is-in) {
+  animation: mo-failsafe 0s 1.5s forwards;
+}
+@keyframes mo-failsafe {
+  to { opacity: 1; translate: none; scale: none; }
+}
+
+/* --- Hero: reine CSS-Keyframes, laeuft ohne JS --- */
+[data-hero-item] {
+  animation: mo-hero-in 700ms var(--mo-ease) both;
+  animation-delay: calc(var(--mo-i, 0) * 90ms);
+}
+/* h1 nur verschieben, kein Opacity-Fade (LCP) */
+h1[data-hero-item] { animation-name: mo-hero-in-h1; }
+@keyframes mo-hero-in {
+  from { opacity: .001; translate: 0 16px; }
+  to   { opacity: 1;    translate: 0 0; }
+}
+@keyframes mo-hero-in-h1 {
+  from { translate: 0 16px; }
+  to   { translate: 0 0; }
+}
+
+/* --- Scrollgebunden (Progressive Enhancement) --- */
+@keyframes mo-par-slow {
+  from { translate: 0 -40px; }
+  to   { translate: 0 40px; }
+}
+@keyframes mo-par-fast {
+  from { translate: 0 -80px; }
+  to   { translate: 0 80px; }
+}
+@keyframes mo-hero-scroll {
+  from { scale: 1;   opacity: 1; }
+  to   { scale: .96; opacity: .7; }
+}
+
+@supports (animation-timeline: view()) {
+  [data-parallax] {
+    animation: mo-par-slow linear both;
+    animation-timeline: view();
+  }
+  [data-parallax="fast"] { animation-name: mo-par-fast; }
+
+  [data-hero-scroll] {
+    animation: mo-hero-scroll linear both;
+    animation-timeline: view();
+    animation-range: exit 0% exit 100%;
+  }
+  /* Hero-Eintritt und Scroll-Effekt am selben Element kombinieren */
+  [data-hero-item][data-hero-scroll] {
+    animation: mo-hero-in 700ms var(--mo-ease) both, mo-hero-scroll linear both;
+    animation-delay: calc(var(--mo-i, 0) * 90ms), 0s;
+    animation-timeline: auto, view();
+    animation-range: normal, exit 0% exit 100%;
+  }
+}
+
+/* --- Dekoration: statischer Verlauf, kein blur-Filter --- */
+.mo-glow {
+  background: radial-gradient(closest-side,
+    rgba(249, 115, 22, .22),
+    rgba(251, 191, 36, .08) 55%,
+    transparent 100%);
+  pointer-events: none;
+}
+
+/* --- Marquee: pausiert, solange ausserhalb des Viewports --- */
+.marquee-container.is-paused .marquee-content {
+  animation-play-state: paused;
+}
+
+/* --- Hover nur mit Maus --- */
+@media (hover: hover) and (pointer: fine) {
+  .mo-lift {
+    transition: transform 200ms var(--mo-ease), border-color 200ms, box-shadow 200ms;
+  }
+  .mo-lift:hover {
+    transform: translateY(-4px);
+    border-color: rgba(249, 115, 22, .5);
+    box-shadow: 0 12px 28px -12px rgba(249, 115, 22, .25);
+  }
+  /* Kombination mit Reveal: beide Transitions behalten */
+  html.js [data-reveal].mo-lift {
+    transition-property: opacity, translate, scale, transform, border-color, box-shadow;
+    transition-duration: var(--mo-dur), var(--mo-dur), var(--mo-dur), 200ms, 200ms, 200ms;
+    transition-timing-function: var(--mo-ease);
+    transition-delay: calc(min(var(--mo-i, 0), 6) * 70ms), calc(min(var(--mo-i, 0), 6) * 70ms), calc(min(var(--mo-i, 0), 6) * 70ms), 0s, 0s, 0s;
+  }
+  html.js [data-reveal].mo-lift.mo-now {
+    transition-delay: 0s;
+  }
+}
+
+/* --- Nav: nach dem Scrollen etwas dichter --- */
+nav[data-nav] {
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+nav[data-nav].is-scrolled {
+  background-color: rgba(2, 6, 23, .92);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .06), 0 8px 24px -12px rgba(0, 0, 0, .6);
+}
+
+/* --- Reduzierte Bewegung: alles sichtbar, nichts animiert --- */
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal],
+  html.js [data-reveal]:not(.is-in) {
+    opacity: 1 !important;
+    translate: none !important;
+    scale: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+  [data-hero-item],
+  [data-hero-item][data-hero-scroll],
+  [data-parallax],
+  [data-hero-scroll] {
+    animation: none !important;
+  }
+  .mo-lift,
+  .mo-lift:hover {
+    transform: none;
+    transition: none;
+  }
+  nav[data-nav] { transition: none; }
+}
