@@ -16,5 +16,5 @@
 - [x] 3.2 Replace the Tailwind Play CDN on `referenzen/studioplan/index.html` with the compiled stylesheet and rebuild `assets/css/tailwind.css`
 
 ## 4. Integration (owner: orchestrator)
-- [ ] 4.1 Browser check desktop and mobile: no console errors, reveals fire on entry, nothing hidden after scrolling back, no GSAP requests
+- [x] 4.1 Browser check desktop and mobile: no console errors, reveals fire on entry, nothing hidden after scrolling back, no GSAP requests
 - [ ] 4.2 Deploy to production and verify the live site
