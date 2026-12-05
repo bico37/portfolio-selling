@@ -157,16 +157,6 @@
 
 /* ---------- Fallstudien-Bausteine (Worbis, J4K) ---------- */
 
-/* Reveal: nur mit JS versteckt, ohne JS oder bei Fehler bleibt alles sichtbar */
-.js .cs-reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-  transition-delay: var(--cs-delay, 0ms);
-}
-.js .cs-reveal.is-visible,
-.js.cs-reveal-all .cs-reveal { opacity: 1; transform: none; }
-
 /* Browser-Mockup und Smartphone-Rahmen */
 .cs-browser { box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.04); }
 .cs-phone-frame {
@@ -200,6 +190,5 @@
 .cs-shot { box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.7); }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .cs-reveal { opacity: 1; transform: none; transition: none; }
   .cs-hero-in { animation: none; }
 }
