@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('cs-reveal-all')},4000);</script>
+    <script>document.documentElement.classList.add('js');</script>
 
     <title>Studioplan: Dienstplan für Yellow Fitness Linz & Alive Perg | Bergmair.Digital</title>
     <meta name="description" content="Fallstudie: Studioplan, ein individuell entwickelter Dienst- und Terminplan für Yellow Fitness Linz und Alive Perg. Ersetzt Zettel und lose Nachrichten. Mit Next.js, PostgreSQL und Docker.">
@@ -41,7 +41,8 @@
       @media (max-width: 1023px) { .cs-compose-phone { width: 42%; max-width: 220px; } }
     </style>
     <link rel="preload" as="image" href="/assets/img/referenzen/studioplan/hero-1600.webp" imagesrcset="/assets/img/referenzen/studioplan/hero-960.webp 960w, /assets/img/referenzen/studioplan/hero-1600.webp 1600w" imagesizes="(min-width: 1024px) 1024px, 100vw">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/assets/css/tailwind.css">
+    <link rel="stylesheet" href="/assets/css/motion.css">
     <style>html { background-color: #020617; }</style>
 
     <script type="application/ld+json">
@@ -128,59 +129,59 @@
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="ausgang-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
   <div class="grid lg:grid-cols-12 gap-12">
-    <div class="cs-reveal lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ausgangssituation</p><h2 id="ausgang-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Ein Zettel, viele Nachrichten, zwei Standorte</h2>
+    <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Ausgangssituation</p><h2 id="ausgang-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Ein Zettel, viele Nachrichten, zwei Standorte</h2>
       <p class="text-slate-300 text-lg leading-relaxed">Die Studios planten Dienste auf einem Papierblatt. Änderungen kamen als lose Nachrichten dazu. Mit zwei Standorten ist die Frage immer dieselbe: Wer arbeitet wann wo, wer ist im Urlaub, welche Termine stehen an?</p></div>
-    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4 content-start">
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Ein Blatt Papier</h3><p class="text-slate-300 leading-relaxed">Der Dienstplan lebte auf Papier. Er war nur dort sichtbar, wo das Blatt lag.</p></div>
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Lose Nachrichten</h3><p class="text-slate-300 leading-relaxed">Änderungen kamen als einzelne Nachrichten dazu, ein gemeinsamer aktueller Stand fehlte.</p></div>
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Zwei Standorte</h3><p class="text-slate-300 leading-relaxed">Dienste, Termine und Urlaube beider Studios mussten gemeinsam im Blick bleiben.</p></div>
-      <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Viele Arten von Einträgen</h3><p class="text-slate-300 leading-relaxed">Schichten, Termine wie Probetraining, Urlaub und Aufgaben gehören zusammen, standen aber getrennt.</p></div>
+    <div data-reveal-group class="lg:col-span-7 grid sm:grid-cols-2 gap-4 content-start">
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Ein Blatt Papier</h3><p class="text-slate-300 leading-relaxed">Der Dienstplan lebte auf Papier. Er war nur dort sichtbar, wo das Blatt lag.</p></div>
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Lose Nachrichten</h3><p class="text-slate-300 leading-relaxed">Änderungen kamen als einzelne Nachrichten dazu, ein gemeinsamer aktueller Stand fehlte.</p></div>
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Zwei Standorte</h3><p class="text-slate-300 leading-relaxed">Dienste, Termine und Urlaube beider Studios mussten gemeinsam im Blick bleiben.</p></div>
+      <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Viele Arten von Einträgen</h3><p class="text-slate-300 leading-relaxed">Schichten, Termine wie Probetraining, Urlaub und Aufgaben gehören zusammen, standen aber getrennt.</p></div>
     </div>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="aufgabe-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
   <div class="grid lg:grid-cols-12 gap-12">
-    <div class="cs-reveal lg:col-span-6"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Aufgabenstellung</p><h2 id="aufgabe-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Ein gemeinsamer Plan für das ganze Team</h2>
+    <div data-reveal class="lg:col-span-6"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Aufgabenstellung</p><h2 id="aufgabe-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Ein gemeinsamer Plan für das ganze Team</h2>
       <p class="text-slate-300 text-lg leading-relaxed">Das Team braucht einen Kalender, den alle auf dem Handy und am Rechner öffnen können. Er soll Schichten, Termine, Urlaub und Aufgaben beider Studios zeigen und vor Fehlern warnen, bevor sie passieren.</p></div>
-    <div class="cs-reveal lg:col-span-6"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Lösung</p><h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Studioplan</h2>
+    <div data-reveal class="lg:col-span-6"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Lösung</p><h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Studioplan</h2>
       <p class="text-slate-300 text-lg leading-relaxed">Eine individuell entwickelte Webanwendung: Tag, Woche und Monat mit beiden Studios nebeneinander, Schichten per Drag &amp; Drop, Warnungen bei Konflikten und Aufgabenlisten je Studio. Die Daten sind auf allen Geräten gleich, der Zugang ist nur für das Team.</p></div>
   </div></div>
         </section>
         <section id="rundgang" class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="rundgang-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-14 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Rundgang</p><h2 id="rundgang-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Der Studioplan im Alltag</h2><p class="text-slate-300 text-lg">Ein kurzer Durchlauf durch die wichtigsten Ansichten. Zu sehen sind fiktive Demodaten in der Oberfläche von Yellow und Alive.</p></div>
-  <figure class="cs-reveal max-w-5xl mx-auto mb-20 lg:mb-28">
+  <div data-reveal class="max-w-2xl mb-14"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Rundgang</p><h2 id="rundgang-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Der Studioplan im Alltag</h2><p class="text-slate-300 text-lg">Ein kurzer Durchlauf durch die wichtigsten Ansichten. Zu sehen sind fiktive Demodaten in der Oberfläche von Yellow und Alive.</p></div>
+  <figure data-reveal class="max-w-5xl mx-auto mb-20 lg:mb-28">
     <div class="cs-browser bg-slate-950 rounded-xl border-4 border-slate-800 overflow-hidden">
       <video class="block w-full h-auto" id="rundgang-video" width="1280" height="800" poster="/assets/img/referenzen/studioplan/rundgang-poster.webp" muted loop playsinline autoplay preload="none" aria-label="Kurzer Durchlauf durch Woche, Studiowechsel, Team, Konflikte, Aufgaben und Stunden im Studioplan (ohne Ton)"><source src="/assets/img/referenzen/studioplan/rundgang.mp4" type="video/mp4"></video>
     </div>
     <figcaption class="mt-4 text-center text-sm text-slate-500">Kurzer Durchlauf ohne Ton, rund 20 Sekunden. Fiktive Demodaten.</figcaption>
   </figure>
   <div class="space-y-20 lg:space-y-28">
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Zwei Standorte</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Beide Studios in einer Woche</h3><p class="text-slate-300 text-lg leading-relaxed">Das Zeitraster zeigt Yellow Linz und Alive Perg nebeneinander. Ein Filter wechselt auf einen Standort, die Akzentfarbe folgt dem gewählten Studio.</p></div>
-  <div class="cs-reveal lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Zwei Standorte</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Beide Studios in einer Woche</h3><p class="text-slate-300 text-lg leading-relaxed">Das Zeitraster zeigt Yellow Linz und Alive Perg nebeneinander. Ein Filter wechselt auf einen Standort, die Akzentfarbe folgt dem gewählten Studio.</p></div>
+  <div data-reveal class="lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Yellow Linz</span>
   </div><img src="/assets/img/referenzen/studioplan/studio-linz-1600.webp" srcset="/assets/img/referenzen/studioplan/studio-linz-960.webp 960w, /assets/img/referenzen/studioplan/studio-linz-1600.webp 1600w" sizes="(min-width: 1024px) 700px, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Wochenansicht des Studioplans gefiltert auf Yellow Fitness Linz mit gelber Akzentfarbe (Demodaten)" class="block w-full h-auto"></div></div></div>
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Besetzung</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Team-Übersicht mit Besetzungszeile</h3><p class="text-slate-300 text-lg leading-relaxed">Die Team-Woche zeigt pro Person und Tag, wer wo eingeteilt ist. Pro Studio und Wochentag werden die besetzten Zeiten gezählt, unbesetzte Abschnitte sind markiert.</p></div>
-  <div class="cs-reveal lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Besetzung</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Team-Übersicht mit Besetzungszeile</h3><p class="text-slate-300 text-lg leading-relaxed">Die Team-Woche zeigt pro Person und Tag, wer wo eingeteilt ist. Pro Studio und Wochentag werden die besetzten Zeiten gezählt, unbesetzte Abschnitte sind markiert.</p></div>
+  <div data-reveal class="lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Team</span>
   </div><img src="/assets/img/referenzen/studioplan/team-1600.webp" srcset="/assets/img/referenzen/studioplan/team-960.webp 960w, /assets/img/referenzen/studioplan/team-1600.webp 1600w" sizes="(min-width: 1024px) 700px, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Team-Woche im Studioplan mit Besetzungszeile und hervorgehobenen unbesetzten Zeiten (Demodaten)" class="block w-full h-auto"></div></div></div>
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Warnungen</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Konflikte vor dem Speichern sehen</h3><p class="text-slate-300 text-lg leading-relaxed">Der Plan warnt bei Doppelbuchungen, bei zwei Studios zur selben Zeit sowie bei Urlaub und Feiertagen, noch bevor gespeichert wird.</p></div>
-  <div class="cs-reveal lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Warnungen</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Konflikte vor dem Speichern sehen</h3><p class="text-slate-300 text-lg leading-relaxed">Der Plan warnt bei Doppelbuchungen, bei zwei Studios zur selben Zeit sowie bei Urlaub und Feiertagen, noch bevor gespeichert wird.</p></div>
+  <div data-reveal class="lg:col-span-7"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Konflikt</span>
   </div><img src="/assets/img/referenzen/studioplan/konflikt-1600.webp" srcset="/assets/img/referenzen/studioplan/konflikt-960.webp 960w, /assets/img/referenzen/studioplan/konflikt-1600.webp 1600w" sizes="(min-width: 1024px) 700px, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Konfliktwarnung im Studioplan: eine Person ist zur selben Zeit in zwei Studios eingeplant (Demodaten)" class="block w-full h-auto"></div></div></div>
-  <div class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-  <div class="cs-reveal lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Aufgaben</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Tägliche Aufgaben je Studio</h3><p class="text-slate-300 text-lg leading-relaxed">Pflichtaufgaben für Vormittag, Nachmittag und Wochenende lassen sich abhaken. Dazu gibt es Monatsaufgaben und einen Excel-Export.</p></div>
-  <div class="cs-reveal lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal-group class="grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+  <div data-reveal class="lg:col-span-5 lg:order-2"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Aufgaben</p><h3 class="text-2xl md:text-3xl font-bold text-white mb-4">Tägliche Aufgaben je Studio</h3><p class="text-slate-300 text-lg leading-relaxed">Pflichtaufgaben für Vormittag, Nachmittag und Wochenende lassen sich abhaken. Dazu gibt es Monatsaufgaben und einen Excel-Export.</p></div>
+  <div data-reveal class="lg:col-span-7 lg:order-1"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Aufgaben</span>
@@ -189,63 +190,63 @@
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="funktionen-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Funktionen</p><h2 id="funktionen-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was der Studioplan kann</h2><p class="text-slate-300 text-lg">Eine Auswahl der umgesetzten Funktionen.</p></div>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Tag, Woche, Monat</h3><p class="text-slate-300 leading-relaxed">Wochenraster mit beiden Studios nebeneinander, dazu Team-Übersicht und Standortfilter.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Schichten mit Wiederholung</h3><p class="text-slate-300 leading-relaxed">Wöchentlich oder alle zwei Wochen, mit Pause an Feiertagen. Serien lassen sich für einen Tag, ab hier oder ganz ändern.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Drag &amp; Drop</h3><p class="text-slate-300 leading-relaxed">Schichten verschieben, in der Länge ändern oder direkt im Raster aufziehen. Konflikte werden vorher gemeldet.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Terminarten</h3><p class="text-slate-300 leading-relaxed">Studioführung, Probetraining, Einführungstraining, Trainingsplan, Handwerker, Sonstiges und „Belegt“.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Urlaub und Feiertage</h3><p class="text-slate-300 leading-relaxed">Urlaub mit Konfliktanzeige, österreichische Feiertage inklusive beweglicher Termine.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Aufgabenlisten</h3><p class="text-slate-300 leading-relaxed">Tägliche Listen je Studio und Schicht, Monatsaufgaben und Excel-Export.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Geplante Stunden</h3><p class="text-slate-300 leading-relaxed">Monatliche Planstunden je Person und Studio mit Excel-Export. Geplante Stunden, keine Zeiterfassung.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Team verwalten</h3><p class="text-slate-300 leading-relaxed">Ausgeschiedene Mitarbeitende bleiben mit ihrer Historie erhalten.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Rückgängig und Mehrgeräte</h3><p class="text-slate-300 leading-relaxed">Rückgängig und Wiederholen, gemeinsame Daten auf allen Geräten und Hinweis bei gleichzeitiger Bearbeitung.</p></div>
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Funktionen</p><h2 id="funktionen-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was der Studioplan kann</h2><p class="text-slate-300 text-lg">Eine Auswahl der umgesetzten Funktionen.</p></div>
+  <div data-reveal-group class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Tag, Woche, Monat</h3><p class="text-slate-300 leading-relaxed">Wochenraster mit beiden Studios nebeneinander, dazu Team-Übersicht und Standortfilter.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Schichten mit Wiederholung</h3><p class="text-slate-300 leading-relaxed">Wöchentlich oder alle zwei Wochen, mit Pause an Feiertagen. Serien lassen sich für einen Tag, ab hier oder ganz ändern.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Drag &amp; Drop</h3><p class="text-slate-300 leading-relaxed">Schichten verschieben, in der Länge ändern oder direkt im Raster aufziehen. Konflikte werden vorher gemeldet.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Terminarten</h3><p class="text-slate-300 leading-relaxed">Studioführung, Probetraining, Einführungstraining, Trainingsplan, Handwerker, Sonstiges und „Belegt“.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Urlaub und Feiertage</h3><p class="text-slate-300 leading-relaxed">Urlaub mit Konfliktanzeige, österreichische Feiertage inklusive beweglicher Termine.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Aufgabenlisten</h3><p class="text-slate-300 leading-relaxed">Tägliche Listen je Studio und Schicht, Monatsaufgaben und Excel-Export.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Geplante Stunden</h3><p class="text-slate-300 leading-relaxed">Monatliche Planstunden je Person und Studio mit Excel-Export. Geplante Stunden, keine Zeiterfassung.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Team verwalten</h3><p class="text-slate-300 leading-relaxed">Ausgeschiedene Mitarbeitende bleiben mit ihrer Historie erhalten.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Rückgängig und Mehrgeräte</h3><p class="text-slate-300 leading-relaxed">Rückgängig und Wiederholen, gemeinsame Daten auf allen Geräten und Hinweis bei gleichzeitiger Bearbeitung.</p></div>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="nutzen-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Nutzen für die Studios</p><h2 id="nutzen-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was sich im Arbeitsalltag ändern soll</h2><p class="text-slate-300 text-lg">Die Einführung im Studioalltag läuft. Die folgenden Punkte beschreiben, wofür der Plan gebaut ist.</p></div>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Ein Stand für alle</h3><p class="text-slate-300 leading-relaxed">Alle im Team sehen denselben Plan, am Handy wie am Rechner.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Weniger Rückfragen</h3><p class="text-slate-300 leading-relaxed">Wer wann wo arbeitet, steht im Plan und nicht mehr in einzelnen Nachrichten.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Fehler früh erkennen</h3><p class="text-slate-300 leading-relaxed">Doppelbuchungen, Urlaubskonflikte und unbesetzte Zeiten fallen vor dem Speichern auf.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Überblick über beide Studios</h3><p class="text-slate-300 leading-relaxed">Eine Ansicht für beide Standorte, bei Bedarf gefiltert auf ein Studio.</p></div>
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Nutzen für die Studios</p><h2 id="nutzen-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Was sich im Arbeitsalltag ändern soll</h2><p class="text-slate-300 text-lg">Die Einführung im Studioalltag läuft. Die folgenden Punkte beschreiben, wofür der Plan gebaut ist.</p></div>
+  <div data-reveal-group class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Ein Stand für alle</h3><p class="text-slate-300 leading-relaxed">Alle im Team sehen denselben Plan, am Handy wie am Rechner.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Weniger Rückfragen</h3><p class="text-slate-300 leading-relaxed">Wer wann wo arbeitet, steht im Plan und nicht mehr in einzelnen Nachrichten.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Fehler früh erkennen</h3><p class="text-slate-300 leading-relaxed">Doppelbuchungen, Urlaubskonflikte und unbesetzte Zeiten fallen vor dem Speichern auf.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Überblick über beide Studios</h3><p class="text-slate-300 leading-relaxed">Eine Ansicht für beide Standorte, bei Bedarf gefiltert auf ein Studio.</p></div>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="ansichten-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Desktop und Mobil</p><h2 id="ansichten-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Am Rechner und in der Hosentasche</h2><p class="text-slate-300 text-lg">Unter 1024 Pixel Breite wechselt die Oberfläche auf eine mobile Ansicht: Wochenleiste, Tagesagenda je Studio, Aufgaben, Monat mit Punkten und ein „+“-Knopf für neue Einträge.</p></div>
-  <div class="grid lg:grid-cols-2 gap-8 mb-16 items-start">
-    <div class="cs-reveal"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Desktop und Mobil</p><h2 id="ansichten-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Am Rechner und in der Hosentasche</h2><p class="text-slate-300 text-lg">Unter 1024 Pixel Breite wechselt die Oberfläche auf eine mobile Ansicht: Wochenleiste, Tagesagenda je Studio, Aufgaben, Monat mit Punkten und ein „+“-Knopf für neue Einträge.</p></div>
+  <div data-reveal-group class="grid lg:grid-cols-2 gap-8 mb-16 items-start">
+    <div data-reveal><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Monat</span>
   </div><img src="/assets/img/referenzen/studioplan/monat-1600.webp" srcset="/assets/img/referenzen/studioplan/monat-960.webp 960w, /assets/img/referenzen/studioplan/monat-1600.webp 1600w" sizes="(min-width: 1024px) 560px, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Monatsansicht des Studioplans im Dezember mit Feiertagen und Urlauben (Demodaten)" class="block w-full h-auto"></div><p class="mt-3 text-sm text-slate-400">Monatsansicht mit Feiertagen und Urlauben</p></div>
-    <div class="cs-reveal"><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
+    <div data-reveal><div class="cs-browser bg-slate-900 rounded-xl border-4 border-slate-800 overflow-hidden cs-shot">
   <div class="bg-slate-950 px-4 py-3 flex items-center gap-4 border-b border-slate-800">
     <div class="flex gap-2" aria-hidden="true"><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span><span class="w-3 h-3 rounded-full bg-slate-700"></span></div>
     <span class="truncate bg-slate-900 text-slate-500 text-xs px-3 py-1 rounded-full border border-slate-800">studioplan · Stunden</span>
   </div><img src="/assets/img/referenzen/studioplan/stunden-1600.webp" srcset="/assets/img/referenzen/studioplan/stunden-960.webp 960w, /assets/img/referenzen/studioplan/stunden-1600.webp 1600w" sizes="(min-width: 1024px) 560px, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Stundenauswertung im Studioplan mit geplanten Stunden pro Person und Studio (Demodaten)" class="block w-full h-auto"></div><p class="mt-3 text-sm text-slate-400">Geplante Stunden je Person und Studio</p></div>
   </div>
-  <div class="cs-snap cs-snap--4" role="list" aria-label="Smartphone-Ansichten">
-  <figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-agenda-860.webp" srcset="/assets/img/referenzen/studioplan/m-agenda-430.webp 430w, /assets/img/referenzen/studioplan/m-agenda-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Tagesagenda des Studioplans auf dem Smartphone, gegliedert nach Studio (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Tagesagenda</figcaption></figure><figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-unbesetzt-860.webp" srcset="/assets/img/referenzen/studioplan/m-unbesetzt-430.webp 430w, /assets/img/referenzen/studioplan/m-unbesetzt-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Tagesagenda mit Vertretung und einer unbesetzten Schicht auf dem Smartphone (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Unbesetzte Schicht</figcaption></figure><figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-aufgaben-860.webp" srcset="/assets/img/referenzen/studioplan/m-aufgaben-430.webp 430w, /assets/img/referenzen/studioplan/m-aufgaben-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Aufgabenliste im Studioplan auf dem Smartphone zum Abhaken (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Aufgaben</figcaption></figure><figure role="listitem" class="cs-reveal"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-monat-860.webp" srcset="/assets/img/referenzen/studioplan/m-monat-430.webp 430w, /assets/img/referenzen/studioplan/m-monat-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Monatsansicht des Studioplans auf dem Smartphone mit Punkten je Tag (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Monat</figcaption></figure>
+  <div data-reveal class="cs-snap cs-snap--4" role="list" aria-label="Smartphone-Ansichten">
+  <figure role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-agenda-860.webp" srcset="/assets/img/referenzen/studioplan/m-agenda-430.webp 430w, /assets/img/referenzen/studioplan/m-agenda-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Tagesagenda des Studioplans auf dem Smartphone, gegliedert nach Studio (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Tagesagenda</figcaption></figure><figure role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-unbesetzt-860.webp" srcset="/assets/img/referenzen/studioplan/m-unbesetzt-430.webp 430w, /assets/img/referenzen/studioplan/m-unbesetzt-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Tagesagenda mit Vertretung und einer unbesetzten Schicht auf dem Smartphone (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Unbesetzte Schicht</figcaption></figure><figure role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-aufgaben-860.webp" srcset="/assets/img/referenzen/studioplan/m-aufgaben-430.webp 430w, /assets/img/referenzen/studioplan/m-aufgaben-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Aufgabenliste im Studioplan auf dem Smartphone zum Abhaken (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Aufgaben</figcaption></figure><figure role="listitem"><div class="cs-phone-frame overflow-hidden rounded-[2rem] border-[6px] border-slate-800 bg-slate-900"><img src="/assets/img/referenzen/studioplan/m-monat-860.webp" srcset="/assets/img/referenzen/studioplan/m-monat-430.webp 430w, /assets/img/referenzen/studioplan/m-monat-860.webp 860w" sizes="(min-width: 1024px) 240px, 72vw" width="430" height="932" loading="lazy" decoding="async" alt="Monatsansicht des Studioplans auf dem Smartphone mit Punkten je Tag (Demodaten)"></div><figcaption class="mt-3 text-center text-sm text-slate-400">Monat</figcaption></figure>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-900 border-b border-white/5" aria-labelledby="technik-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-2xl mb-12 cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Technische Umsetzung</p><h2 id="technik-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Gebaut für den täglichen Betrieb</h2></div>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Webanwendung</h3><p class="text-slate-300 leading-relaxed">Next.js, React und TypeScript.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Datenbank</h3><p class="text-slate-300 leading-relaxed">PostgreSQL mit Drizzle ORM.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Betrieb</h3><p class="text-slate-300 leading-relaxed">Docker-Container auf einem eigenen Server in Wien.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Sicherung</h3><p class="text-slate-300 leading-relaxed">Verschlüsselte Backups bei einem Anbieter in der EU.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Tests</h3><p class="text-slate-300 leading-relaxed">Automatisierte End-to-End-Tests mit Playwright und Unit-Tests mit Vitest.</p></div>
-    <div class="cs-reveal rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Zugriff</h3><p class="text-slate-300 leading-relaxed">Anmeldung für das Team. Die Daten sind nur über eine authentifizierte API erreichbar, die Seiten werden nicht von Suchmaschinen indexiert.</p></div>
+  <div data-reveal class="max-w-2xl mb-12"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Technische Umsetzung</p><h2 id="technik-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Gebaut für den täglichen Betrieb</h2></div>
+  <div data-reveal-group class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Webanwendung</h3><p class="text-slate-300 leading-relaxed">Next.js, React und TypeScript.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Datenbank</h3><p class="text-slate-300 leading-relaxed">PostgreSQL mit Drizzle ORM.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Betrieb</h3><p class="text-slate-300 leading-relaxed">Docker-Container auf einem eigenen Server in Wien.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Sicherung</h3><p class="text-slate-300 leading-relaxed">Verschlüsselte Backups bei einem Anbieter in der EU.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Tests</h3><p class="text-slate-300 leading-relaxed">Automatisierte End-to-End-Tests mit Playwright und Unit-Tests mit Vitest.</p></div>
+    <div data-reveal class="rounded-2xl border border-slate-800 bg-slate-900 p-6"><h3 class="text-lg font-bold text-white mb-2">Zugriff</h3><p class="text-slate-300 leading-relaxed">Anmeldung für das Team. Die Daten sind nur über eine authentifizierte API erreichbar, die Seiten werden nicht von Suchmaschinen indexiert.</p></div>
   </div></div>
         </section>
         <section class="py-20 lg:py-28 bg-slate-950 border-b border-white/5" aria-labelledby="status-titel">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="max-w-3xl cs-reveal"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Projektstand</p><h2 id="status-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Beauftragt, entwickelt, bereitgestellt</h2>
+  <div data-reveal class="max-w-3xl"><p class="text-xs font-semibold tracking-wider text-orange-500 uppercase mb-3">Projektstand</p><h2 id="status-titel" class="text-3xl md:text-5xl font-bold text-white mb-4">Beauftragt, entwickelt, bereitgestellt</h2>
     <p class="text-slate-300 text-lg leading-relaxed">Das Projekt ist beauftragt und entwickelt. Das Produktivsystem ist seit Dezember 2026 bereitgestellt, die Einführung im Studioalltag läuft.</p></div></div>
         </section>
         <section class="py-24 relative bg-slate-900 border-t border-white/5" aria-labelledby="cta-titel">
@@ -273,7 +274,7 @@
         </div>
     </footer>
 
-    <script src="/assets/js/case-reveal.js" defer></script>
+    <script src="/assets/js/motion.js" defer></script>
     <script>try{if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){var v=document.getElementById("rundgang-video");if(v){v.removeAttribute("autoplay");v.setAttribute("controls","");v.pause();}}}catch(e){}</script>
     <script data-goatcounter="https://bergmair-digital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
