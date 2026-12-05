@@ -43,10 +43,6 @@
     <style>
         /* Verhindert den weißen Blitz und das ungestylte Layout */
         html { background-color: #020617; } /* Deine Hintergrundfarbe slate-950 */
-        /* Einblenden nur mit JavaScript; Fallback nach 2,5 s, falls ein Skript nicht lädt */
-        .js body { opacity: 0; transition: opacity 0.2s ease-in; animation: reveal-fallback 0s linear 2.5s forwards; }
-        .js body.loaded { opacity: 1; }
-        @keyframes reveal-fallback { to { opacity: 1; } }
     </style>
 
     <script type="application/ld+json">
@@ -88,6 +84,7 @@
     
     <link rel="stylesheet" href="./assets/css/styles.css">
     <link rel="stylesheet" href="./assets/css/tailwind.css">
+    <link rel="stylesheet" href="./assets/css/motion.css">
 
     
 </head>
